@@ -1,0 +1,11 @@
+flag,meaning,trips,share
+dq_null_passenger,passenger count not recorded,540149,0.155428
+dq_negative_fare,fare below $0,144118,0.04147
+dq_zero_distance_with_fare,0 miles but fare charged,75846,0.021825
+dq_negative_total,total below $0,63037,0.018139
+dq_suspicious_tip,tip larger than fare,4289,0.001234
+dq_zero_duration,dropoff at or before pickup,2051,0.00059
+dq_extreme_distance,over 100 miles,162,4.7e-05
+dq_extreme_fare,"fare over $1,000",3,1e-06
+dq_null_fare,fare not recorded,0,0.0
+dq_duplicate,exact duplicate row,0,0.0
